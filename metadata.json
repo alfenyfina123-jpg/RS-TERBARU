@@ -1,0 +1,8 @@
+{
+  "name": "Hospital System Agent (SIMRS)",
+  "description": "A multi-agent hospital orchestrator integrating FHIR standards, biometrics, and accounting systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
